@@ -531,15 +531,15 @@ export const EXPERIENCE_DATA: ExperienceItem[] = [
     role: 'Software Developer – Frontend',
     period: 'July 2022 – May 2026',
     summary:
-      'Frontend Engineer leading Angular enterprise architecture, multi-tenant web systems, and AI analytics dashboards. Deputed to Pradhi AI as client-side architect for enterprise voice analytics.',
+      'Frontend Engineer with nearly 4 years of experience leading Angular enterprise architecture, multi-tenant SaaS platforms, and internal web systems—including core delivery on MADINA APPS (20+ client tenants) and a client deputation to Pradhi AI for voice analytics dashboards.',
     highlights: [
-      'Delivered client-side architecture for an enterprise multi-tenant AI voice analytics platform (deputed to Pradhi AI).',
-      'Modernized Version 2.0 across 20+ active tenants for MADINA APPS (Payments & Member Portals) with tenant-specific state isolation and dynamic theming.',
+      'Modernized Version 2.0 across 20+ active tenants for MADINA APPS (Payments & Member Portals) with tenant-specific state isolation, dynamic theming, and multi-gateway payment integrations.',
+      'Built a reusable UI component library of 20+ components using PrimeNG and PrimeFlex to standardize frontend development across enterprise products.',
+      'Optimized frontend rendering via route-level lazy loading, NgRx entity caching, and reactive change strategies, eliminating redundant component re-renders.',
+      'Delivered client-side architecture for an enterprise multi-tenant AI voice analytics platform during a client deputation to Pradhi AI.',
       'Engineered chunk-based real-time audio recording & multi-format audio upload features for low-latency voice ingestion.',
       'Constructed dynamic Reactive Forms with custom validators and FormArray controls for configurable tenant workflows and prompt templating.',
-      'Optimized frontend rendering via route-level lazy loading and reactive change strategies, eliminating redundant component re-renders.',
       'Designed interactive conversational analytics dashboards using D3.js call-metric heatmaps, bar graphs, and pie charts.',
-      'Built a reusable UI component library of 20+ components using PrimeNG and PrimeFlex to standardize frontend development.',
       'Integrated Keycloak authentication with automated session token refresh, tenant-aware route guards, and centralized global exception handling.',
     ],
     techUsed: [

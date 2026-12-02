@@ -56,11 +56,11 @@ import { IconComponent } from '../icon/icon.component';
                   </span>
                 </div>
 
-                <!-- Deputation Spotlight Badge -->
+                <!-- Key Client Engagements Badge -->
                 <div class="mb-4 p-3 rounded-xl bg-amber-50/70 border border-amber-200/60 flex items-center gap-3">
-                  <span class="w-2.5 h-2.5 rounded-full bg-[#F59E0B] animate-pulse"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-[#F59E0B] shrink-0"></span>
                   <span class="text-xs font-mono font-bold text-[#92400E]">
-                    Client Deputation: Pradhi AI — Conversational Voice AI &amp; Analytics Platform Architect
+                    Key Client Engagements: MADINA APPS (Multi-Tenant SaaS) • Pradhi AI (Voice AI Analytics Deputation)
                   </span>
                 </div>
 
