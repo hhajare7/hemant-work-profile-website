@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="100%" height="100%">
+  <defs>
+    <linearGradient id="ds-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+    <filter id="ds-shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#ds-bg)"/>
+
+  <!-- Left Sidebar Component Explorer -->
+  <rect x="0" y="0" width="230" height="675" fill="#0F172A"/>
+  
+  <!-- Logo -->
+  <g transform="translate(24, 28)">
+    <rect width="36" height="36" rx="10" fill="#F59E0B"/>
+    <path d="M12 14 L24 14 M12 20 L20 20 M12 26 L16 26" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="48" y="24" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="800" fill="#FFFFFF">UI DESIGN SYSTEM</text>
+    <text x="48" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" fill="#94A3B8">20+ PRIMENG WRAPPERS</text>
+  </g>
+
+  <!-- Sidebar Component Menu -->
+  <g transform="translate(16, 95)">
+    <rect width="198" height="38" rx="8" fill="#F59E0B" fill-opacity="0.15"/>
+    <circle cx="18" cy="19" r="4" fill="#F59E0B"/>
+    <text x="34" y="23" font-family="sans-serif" font-size="13" font-weight="700" fill="#FBBF24">DataTable Enterprise</text>
+    <text x="34" y="62" font-family="sans-serif" font-size="13" font-weight="500" fill="#94A3B8">Dynamic Form Builder</text>
+    <text x="34" y="100" font-family="sans-serif" font-size="13" font-weight="500" fill="#94A3B8">Button &amp; Badge Matrix</text>
+    <text x="34" y="138" font-family="sans-serif" font-size="13" font-weight="500" fill="#94A3B8">Dialog &amp; Modal Wrappers</text>
+    <text x="34" y="176" font-family="sans-serif" font-size="13" font-weight="500" fill="#94A3B8">Design Tokens &amp; Themes</text>
+    <text x="34" y="214" font-family="sans-serif" font-size="13" font-weight="500" fill="#94A3B8">Telemetry Interceptors</text>
+  </g>
+
+  <!-- Top App Bar -->
+  <rect x="230" y="0" width="970" height="64" fill="#FFFFFF"/>
+  <line x1="230" y1="64" x2="1200" y2="64" stroke="#E2E8F0" stroke-width="1"/>
+  
+  <text x="256" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="800" fill="#0F172A">Enterprise Component Showcase &amp; Design Tokens</text>
+  
+  <g transform="translate(930, 16)">
+    <rect width="130" height="32" rx="16" fill="#FEF3C7" stroke="#FDE68A"/>
+    <text x="65" y="20" font-family="monospace" font-size="11" font-weight="700" fill="#B45309" text-anchor="middle">v2.4.0 (Angular 20)</text>
+    <circle cx="1160" cy="16" r="16" fill="#E2E8F0"/>
+    <text x="1160" y="20" font-family="sans-serif" font-size="11" font-weight="700" fill="#475569" text-anchor="middle">UI</text>
+  </g>
+
+  <!-- Main Content Showcase -->
+  <g transform="translate(254, 84)">
+    
+    <!-- Top Component 1: Enterprise Data Table Card (580px wide) -->
+    <g transform="translate(0, 0)">
+      <rect width="580" height="260" rx="12" fill="#FFFFFF" stroke="#E2E8F0" filter="url(#ds-shadow)"/>
+      <text x="20" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#0F172A">&lt;app-data-table&gt; • Virtual Scroll &amp; Filtering</text>
+      
+      <!-- Table Filter Bar -->
+      <g transform="translate(20, 46)">
+        <rect width="200" height="28" rx="6" fill="#F8FAFC" stroke="#CBD5E1"/>
+        <text x="12" y="18" font-family="sans-serif" font-size="11" fill="#94A3B8">Filter records...</text>
+        <rect x="420" y="0" width="120" height="28" rx="6" fill="#F59E0B"/>
+        <text x="480" y="18" font-family="sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">+ New Column</text>
+      </g>
+
+      <!-- Table Rows -->
+      <g transform="translate(20, 84)">
+        <rect width="540" height="30" rx="4" fill="#F1F5F9"/>
+        <text x="14" y="20" font-family="sans-serif" font-size="11" font-weight="700" fill="#475569">COMPONENT NAME</text>
+        <text x="220" y="20" font-family="sans-serif" font-size="11" font-weight="700" fill="#475569">CATEGORY</text>
+        <text x="360" y="20" font-family="sans-serif" font-size="11" font-weight="700" fill="#475569">TEST COVERAGE</text>
+        <text x="480" y="20" font-family="sans-serif" font-size="11" font-weight="700" fill="#475569">STATUS</text>
+
+        <!-- Row 1 -->
+        <g transform="translate(0, 38)">
+          <text x="14" y="18" font-family="monospace" font-size="11" font-weight="700" fill="#0F172A">&lt;p-table-wrapper&gt;</text>
+          <text x="220" y="18" font-family="sans-serif" font-size="11" fill="#64748B">Data Presentation</text>
+          <text x="360" y="18" font-family="monospace" font-size="11" font-weight="700" fill="#059669">98.4% Unit</text>
+          <rect x="474" y="4" width="56" height="18" rx="9" fill="#ECFDF5"/>
+          <text x="502" y="17" font-family="sans-serif" font-size="9" font-weight="700" fill="#059669" text-anchor="middle">Ready</text>
+        </g>
+        <line x1="0" y1="64" x2="540" y2="64" stroke="#F1F5F9" stroke-width="1"/>
+
+        <!-- Row 2 -->
+        <g transform="translate(0, 72)">
+          <text x="14" y="18" font-family="monospace" font-size="11" font-weight="700" fill="#0F172A">&lt;p-dynamic-form&gt;</text>
+          <text x="220" y="18" font-family="sans-serif" font-size="11" fill="#64748B">Forms &amp; Inputs</text>
+          <text x="360" y="18" font-family="monospace" font-size="11" font-weight="700" fill="#059669">95.2% Unit</text>
+          <rect x="474" y="4" width="56" height="18" rx="9" fill="#ECFDF5"/>
+          <text x="502" y="17" font-family="sans-serif" font-size="9" font-weight="700" fill="#059669" text-anchor="middle">Ready</text>
+        </g>
+        <line x1="0" y1="98" x2="540" y2="98" stroke="#F1F5F9" stroke-width="1"/>
+
+        <!-- Row 3 -->
+        <g transform="translate(0, 106)">
+          <text x="14" y="18" font-family="monospace" font-size="11" font-weight="700" fill="#0F172A">&lt;p-modal-sheet&gt;</text>
+          <text x="220" y="18" font-family="sans-serif" font-size="11" fill="#64748B">Overlays</text>
+          <text x="360" y="18" font-family="monospace" font-size="11" font-weight="700" fill="#059669">100% E2E</text>
+          <rect x="474" y="4" width="56" height="18" rx="9" fill="#ECFDF5"/>
+          <text x="502" y="17" font-family="sans-serif" font-size="9" font-weight="700" fill="#059669" text-anchor="middle">Ready</text>
+        </g>
+      </g>
+    </g>
+
+    <!-- Top Component 2: Design Tokens & Palette Matrix (330px wide) -->
+    <g transform="translate(600, 0)">
+      <rect width="330" height="260" rx="12" fill="#FFFFFF" stroke="#E2E8F0" filter="url(#ds-shadow)"/>
+      <text x="20" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#0F172A">Tenant Design Tokens &amp; Theme engine</text>
+      
+      <!-- Palette Swatches -->
+      <g transform="translate(20, 50)">
+        <text x="0" y="12" font-family="sans-serif" font-size="11" font-weight="600" fill="#64748B">DYNAMIC TENANT PALETTES</text>
+        
+        <!-- Amber 500 -->
+        <rect x="0" y="24" width="64" height="42" rx="8" fill="#F59E0B"/>
+        <text x="32" y="52" font-family="sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">Amber</text>
+
+        <!-- Emerald 500 -->
+        <rect x="74" y="24" width="64" height="42" rx="8" fill="#10B981"/>
+        <text x="106" y="52" font-family="sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">Emerald</text>
+
+        <!-- Indigo 500 -->
+        <rect x="148" y="24" width="64" height="42" rx="8" fill="#6366F1"/>
+        <text x="180" y="52" font-family="sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">Indigo</text>
+
+        <!-- Slate 900 -->
+        <rect x="222" y="24" width="64" height="42" rx="8" fill="#0F172A"/>
+        <text x="254" y="52" font-family="sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">Slate</text>
+      </g>
+
+      <!-- Token Code Snippet preview -->
+      <g transform="translate(20, 140)">
+        <rect width="290" height="96" rx="8" fill="#0F172A"/>
+        <text x="14" y="24" font-family="monospace" font-size="10" fill="#38BDF8">export const currentTenantTheme = {</text>
+        <text x="24" y="44" font-family="monospace" font-size="10" fill="#FBBF24">  primary: 'var(--tenant-brand)',</text>
+        <text x="24" y="64" font-family="monospace" font-size="10" fill="#34D399">  tableDensity: 'compact',</text>
+        <text x="24" y="84" font-family="monospace" font-size="10" fill="#E2E8F0">  borderRadius: '12px'</text>
+        <text x="14" y="94" font-family="monospace" font-size="10" fill="#38BDF8">};</text>
+      </g>
+    </g>
+
+    <!-- Bottom Showcase: Buttons & Form Components (930px wide) -->
+    <g transform="translate(0, 276)">
+      <rect width="930" height="190" rx="12" fill="#FFFFFF" stroke="#E2E8F0" filter="url(#ds-shadow)"/>
+      <text x="20" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#0F172A">Standardized Action Elements &amp; Dynamic Form Controls</text>
+
+      <!-- Buttons Row -->
+      <g transform="translate(20, 52)">
+        <!-- Primary Solid -->
+        <rect width="130" height="36" rx="8" fill="#F59E0B"/>
+        <text x="65" y="23" font-family="sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">Primary Action</text>
+
+        <!-- Secondary Outline -->
+        <g transform="translate(146, 0)">
+          <rect width="130" height="36" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5"/>
+          <text x="65" y="23" font-family="sans-serif" font-size="12" font-weight="700" fill="#D97706" text-anchor="middle">Outline Variant</text>
+        </g>
+
+        <!-- Success Button -->
+        <g transform="translate(292, 0)">
+          <rect width="130" height="36" rx="8" fill="#10B981"/>
+          <text x="65" y="23" font-family="sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">✓ Completed</text>
+        </g>
+
+        <!-- Dark Solid -->
+        <g transform="translate(438, 0)">
+          <rect width="130" height="36" rx="8" fill="#0F172A"/>
+          <text x="65" y="23" font-family="sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">Dark Variant</text>
+        </g>
+
+        <!-- Disabled Button -->
+        <g transform="translate(584, 0)">
+          <rect width="130" height="36" rx="8" fill="#F1F5F9"/>
+          <text x="65" y="23" font-family="sans-serif" font-size="12" font-weight="600" fill="#94A3B8" text-anchor="middle">Disabled State</text>
+        </g>
+
+        <!-- Metric Tag -->
+        <g transform="translate(730, 0)">
+          <rect width="160" height="36" rx="8" fill="#EFF6FF" stroke="#BFDBFE"/>
+          <text x="80" y="23" font-family="monospace" font-size="11" font-weight="700" fill="#1D4ED8" text-anchor="middle">-45% Boilerplate</text>
+        </g>
+      </g>
+
+      <!-- Input Elements row -->
+      <g transform="translate(20, 108)">
+        <g transform="translate(0, 0)">
+          <rect width="270" height="48" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+          <text x="12" y="16" font-family="sans-serif" font-size="9" font-weight="700" fill="#64748B">TENANT IDENTIFIER</text>
+          <text x="12" y="36" font-family="sans-serif" font-size="12" font-weight="600" fill="#0F172A">tenant-alpha-live.pradhi.io</text>
+        </g>
+
+        <g transform="translate(290, 0)">
+          <rect width="270" height="48" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+          <text x="12" y="16" font-family="sans-serif" font-size="9" font-weight="700" fill="#64748B">SCHEMA VALIDATION</text>
+          <text x="12" y="36" font-family="monospace" font-size="12" font-weight="600" fill="#059669">✓ Dynamic Reactive Form Valid</text>
+        </g>
+
+        <g transform="translate(580, 0)">
+          <rect width="310" height="48" rx="8" fill="#FEF3C7" stroke="#FDE68A"/>
+          <text x="155" y="30" font-family="sans-serif" font-size="12" font-weight="700" fill="#B45309" text-anchor="middle">Adopted across 20+ Enterprise Portals</text>
+        </g>
+      </g>
+
+    </g>
+
+  </g>
+</svg>

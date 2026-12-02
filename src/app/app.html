@@ -1,0 +1,46 @@
+<div class="min-h-screen bg-[#FAF8F5] text-[#18181B] flex flex-col font-sans relative selection:bg-[#F59E0B] selection:text-white">
+  
+  <!-- Signature Decorative Yellow Framing Tabs matching the reference image -->
+  <div class="hidden 2xl:block fixed -left-1 top-1/4 w-3.5 h-44 bg-[#F59E0B] rounded-r-xl z-40 pointer-events-none shadow-md"></div>
+  <div class="hidden 2xl:block fixed -right-1 top-1/2 w-3.5 h-36 bg-[#F59E0B] rounded-l-xl z-40 pointer-events-none shadow-md"></div>
+  <div class="hidden 2xl:block fixed -right-1 top-3/4 w-3 h-20 bg-[#FBBF24] rounded-l-lg z-40 pointer-events-none"></div>
+
+  <!-- Navigation Header -->
+  <app-header />
+
+  <!-- Main Content Flow -->
+  <main class="flex-grow">
+    <!-- Hero / Recruiter Elevator Pitch -->
+    <app-hero (copyTriggered)="handleCopy($event)" />
+
+    <!-- About Me Section matching screenshot layout -->
+    <app-about />
+
+    <!-- Impact & Benchmark Numbers -->
+    <app-metrics />
+
+    <!-- Detailed Projects & Architectural Highlights (My Project 3x2 grid) -->
+    <app-projects (openModal)="openProjectModal($event)" />
+
+    <!-- Skills & Technology Matrix (My Specialty 2-column layout) -->
+    <app-skills />
+
+    <!-- Professional Experience & Education (My Experience) -->
+    <app-experience />
+
+    <!-- Direct Reach-out & The Iconic "Say, Hello!" Banner -->
+    <app-contact (copyTriggered)="handleCopy($event)" />
+  </main>
+
+  <!-- Footer (3-column layout matching screenshot) -->
+  <app-footer />
+
+  <!-- Architecture Deep-Dive Modal -->
+  <app-project-modal 
+    [project]="activeProject()" 
+    (close)="closeProjectModal()" />
+
+  <!-- Non-intrusive Toast Notification -->
+  <app-toast [message]="toastMessage()" />
+
+</div>

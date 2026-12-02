@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="100%" height="100%">
+  <defs>
+    <linearGradient id="hr-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+    <linearGradient id="hr-card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FAFAFA"/>
+    </linearGradient>
+    <linearGradient id="hr-primary" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <filter id="hr-shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#0F172A" flood-opacity="0.05"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="1200" height="675" fill="url(#hr-bg)"/>
+
+  <!-- Left Sidebar -->
+  <rect x="0" y="0" width="220" height="675" fill="url(#hr-primary)"/>
+  
+  <!-- Logo -->
+  <g transform="translate(24, 28)">
+    <rect width="36" height="36" rx="10" fill="#10B981"/>
+    <path d="M12 18 L16 22 L24 14" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <text x="48" y="24" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF" letter-spacing="0.5">BACKLINE</text>
+    <text x="48" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" fill="#94A3B8" letter-spacing="1">HR &amp; ATTENDANCE</text>
+  </g>
+
+  <!-- Sidebar Nav Items -->
+  <g transform="translate(16, 95)">
+    <!-- Active Attendance Nav -->
+    <rect width="188" height="40" rx="8" fill="#10B981" fill-opacity="0.15"/>
+    <circle cx="20" cy="20" r="4" fill="#10B981"/>
+    <text x="36" y="24" font-family="sans-serif" font-size="13" font-weight="700" fill="#34D399">Live Attendance</text>
+
+    <!-- Other Navs -->
+    <text x="36" y="66" font-family="sans-serif" font-size="13" font-weight="500" fill="#94A3B8">Shift Roster</text>
+    <text x="36" y="106" font-family="sans-serif" font-size="13" font-weight="500" fill="#94A3B8">Leave Approvals</text>
+    <text x="36" y="146" font-family="sans-serif" font-size="13" font-weight="500" fill="#94A3B8">Department KPIs</text>
+    <text x="36" y="186" font-family="sans-serif" font-size="13" font-weight="500" fill="#94A3B8">Staff Directory</text>
+  </g>
+
+  <!-- Top App Bar -->
+  <rect x="220" y="0" width="980" height="64" fill="#FFFFFF" border-bottom="1px solid #E2E8F0"/>
+  <line x1="220" y1="64" x2="1200" y2="64" stroke="#E2E8F0" stroke-width="1"/>
+  
+  <text x="248" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="800" fill="#0F172A">Enterprise Attendance &amp; Shift Operations</text>
+  
+  <!-- Clock In Indicator Pill -->
+  <g transform="translate(860, 16)">
+    <rect width="180" height="32" rx="16" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1"/>
+    <circle cx="16" cy="16" r="4" fill="#10B981"/>
+    <text x="28" y="20" font-family="monospace" font-size="11" font-weight="700" fill="#065F46">LIVE: 142/150 ACTIVE</text>
+  </g>
+  <circle cx="1150" cy="32" r="16" fill="#E2E8F0"/>
+  <text x="1150" y="36" font-family="sans-serif" font-size="11" font-weight="700" fill="#475569" text-anchor="middle">HH</text>
+
+  <!-- Main Content Dashboard Area -->
+  <g transform="translate(244, 84)">
+    
+    <!-- 4 KPI Stat Cards -->
+    <g transform="translate(0, 0)">
+      <!-- Card 1 -->
+      <rect width="216" height="88" rx="12" fill="url(#hr-card)" stroke="#E2E8F0" stroke-width="1" filter="url(#hr-shadow)"/>
+      <text x="16" y="28" font-family="sans-serif" font-size="11" font-weight="600" fill="#64748B">PRESENT TODAY</text>
+      <text x="16" y="60" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="26" font-weight="800" fill="#0F172A">142 <tspan font-size="14" font-weight="600" fill="#10B981">94.6%</tspan></text>
+      
+      <!-- Card 2 -->
+      <g transform="translate(236, 0)">
+        <rect width="216" height="88" rx="12" fill="url(#hr-card)" stroke="#E2E8F0" stroke-width="1" filter="url(#hr-shadow)"/>
+        <text x="16" y="28" font-family="sans-serif" font-size="11" font-weight="600" fill="#64748B">ON APPROVED LEAVE</text>
+        <text x="16" y="60" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="26" font-weight="800" fill="#0F172A">6 <tspan font-size="14" font-weight="600" fill="#F59E0B">Planned</tspan></text>
+      </g>
+
+      <!-- Card 3 -->
+      <g transform="translate(472, 0)">
+        <rect width="216" height="88" rx="12" fill="url(#hr-card)" stroke="#E2E8F0" stroke-width="1" filter="url(#hr-shadow)"/>
+        <text x="16" y="28" font-family="sans-serif" font-size="11" font-weight="600" fill="#64748B">ON-TIME CLOCK IN</text>
+        <text x="16" y="60" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="26" font-weight="800" fill="#0F172A">98.2% <tspan font-size="14" font-weight="600" fill="#10B981">+2.1%</tspan></text>
+      </g>
+
+      <!-- Card 4 -->
+      <g transform="translate(708, 0)">
+        <rect width="216" height="88" rx="12" fill="url(#hr-card)" stroke="#E2E8F0" stroke-width="1" filter="url(#hr-shadow)"/>
+        <text x="16" y="28" font-family="sans-serif" font-size="11" font-weight="600" fill="#64748B">PENDING REQUESTS</text>
+        <text x="16" y="60" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="26" font-weight="800" fill="#D97706">3 Action Req.</text>
+      </g>
+    </g>
+
+    <!-- Weekly Shift & Clock-In Grid (Left Large Block) -->
+    <g transform="translate(0, 108)">
+      <rect width="580" height="355" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#hr-shadow)"/>
+      <text x="24" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#0F172A">Weekly Shift Coverage &amp; Attendance Logs</text>
+      
+      <!-- Table Header -->
+      <rect x="24" y="56" width="532" height="32" rx="6" fill="#F8FAFC"/>
+      <text x="36" y="76" font-family="sans-serif" font-size="11" font-weight="700" fill="#64748B">EMPLOYEE</text>
+      <text x="180" y="76" font-family="sans-serif" font-size="11" font-weight="700" fill="#64748B">ROLE</text>
+      <text x="280" y="76" font-family="sans-serif" font-size="11" font-weight="700" fill="#64748B">CHECK-IN</text>
+      <text x="390" y="76" font-family="sans-serif" font-size="11" font-weight="700" fill="#64748B">STATUS</text>
+      <text x="490" y="76" font-family="sans-serif" font-size="11" font-weight="700" fill="#64748B">SHIFT</text>
+
+      <!-- Row 1 -->
+      <g transform="translate(24, 96)">
+        <circle cx="16" cy="18" r="10" fill="#E0E7FF"/>
+        <text x="16" y="22" font-family="sans-serif" font-size="9" font-weight="700" fill="#4338CA" text-anchor="middle">RS</text>
+        <text x="36" y="22" font-family="sans-serif" font-size="12" font-weight="600" fill="#0F172A">Rahul Sharma</text>
+        <text x="156" y="22" font-family="sans-serif" font-size="11" fill="#64748B">Lead Arch.</text>
+        <text x="256" y="22" font-family="monospace" font-size="11" fill="#0F172A">08:58 AM</text>
+        <rect x="366" y="8" width="70" height="22" rx="11" fill="#ECFDF5"/>
+        <text x="401" y="23" font-family="sans-serif" font-size="10" font-weight="700" fill="#059669" text-anchor="middle">On Time</text>
+        <text x="466" y="22" font-family="sans-serif" font-size="11" fill="#64748B">Morning A</text>
+      </g>
+      <line x1="24" y1="138" x2="556" y2="138" stroke="#F1F5F9" stroke-width="1"/>
+
+      <!-- Row 2 -->
+      <g transform="translate(24, 146)">
+        <circle cx="16" cy="18" r="10" fill="#FEF3C7"/>
+        <text x="16" y="22" font-family="sans-serif" font-size="9" font-weight="700" fill="#B45309" text-anchor="middle">AP</text>
+        <text x="36" y="22" font-family="sans-serif" font-size="12" font-weight="600" fill="#0F172A">Ananya Patel</text>
+        <text x="156" y="22" font-family="sans-serif" font-size="11" fill="#64748B">UI Dev</text>
+        <text x="256" y="22" font-family="monospace" font-size="11" fill="#0F172A">09:04 AM</text>
+        <rect x="366" y="8" width="70" height="22" rx="11" fill="#ECFDF5"/>
+        <text x="401" y="23" font-family="sans-serif" font-size="10" font-weight="700" fill="#059669" text-anchor="middle">On Time</text>
+        <text x="466" y="22" font-family="sans-serif" font-size="11" fill="#64748B">Morning A</text>
+      </g>
+      <line x1="24" y1="188" x2="556" y2="188" stroke="#F1F5F9" stroke-width="1"/>
+
+      <!-- Row 3 -->
+      <g transform="translate(24, 196)">
+        <circle cx="16" cy="18" r="10" fill="#FEE2E2"/>
+        <text x="16" y="22" font-family="sans-serif" font-size="9" font-weight="700" fill="#B91C1C" text-anchor="middle">VK</text>
+        <text x="36" y="22" font-family="sans-serif" font-size="12" font-weight="600" fill="#0F172A">Vikram Kumar</text>
+        <text x="156" y="22" font-family="sans-serif" font-size="11" fill="#64748B">QA Eng.</text>
+        <text x="256" y="22" font-family="monospace" font-size="11" fill="#0F172A">09:35 AM</text>
+        <rect x="366" y="8" width="70" height="22" rx="11" fill="#FEF3C7"/>
+        <text x="401" y="23" font-family="sans-serif" font-size="10" font-weight="700" fill="#B45309" text-anchor="middle">Grace Mins</text>
+        <text x="466" y="22" font-family="sans-serif" font-size="11" fill="#64748B">Flexible B</text>
+      </g>
+      <line x1="24" y1="238" x2="556" y2="238" stroke="#F1F5F9" stroke-width="1"/>
+
+      <!-- Row 4 -->
+      <g transform="translate(24, 246)">
+        <circle cx="16" cy="18" r="10" fill="#E2E8F0"/>
+        <text x="16" y="22" font-family="sans-serif" font-size="9" font-weight="700" fill="#475569" text-anchor="middle">SM</text>
+        <text x="36" y="22" font-family="sans-serif" font-size="12" font-weight="600" fill="#0F172A">Sneha Menon</text>
+        <text x="156" y="22" font-family="sans-serif" font-size="11" fill="#64748B">DevOps</text>
+        <text x="256" y="22" font-family="monospace" font-size="11" fill="#94A3B8">--:--</text>
+        <rect x="366" y="8" width="70" height="22" rx="11" fill="#EFF6FF"/>
+        <text x="401" y="23" font-family="sans-serif" font-size="10" font-weight="700" fill="#2563EB" text-anchor="middle">Approved WFH</text>
+        <text x="466" y="22" font-family="sans-serif" font-size="11" fill="#64748B">Remote</text>
+      </g>
+    </g>
+
+    <!-- Right Side Queue & Roster Summary -->
+    <g transform="translate(604, 108)">
+      <rect width="320" height="355" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#hr-shadow)"/>
+      <text x="20" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#0F172A">Pending Leave Requests</text>
+
+      <!-- Leave Item 1 -->
+      <g transform="translate(20, 56)">
+        <rect width="280" height="82" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+        <text x="14" y="24" font-family="sans-serif" font-size="12" font-weight="700" fill="#0F172A">Kavita Rao • Annual Leave</text>
+        <text x="14" y="42" font-family="sans-serif" font-size="11" fill="#64748B">Nov 03 – Nov 05 (3 Days)</text>
+        <rect x="156" y="50" width="56" height="22" rx="6" fill="#10B981"/>
+        <text x="184" y="65" font-family="sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">Approve</text>
+        <rect x="218" y="50" width="48" height="22" rx="6" fill="#E2E8F0"/>
+        <text x="242" y="65" font-family="sans-serif" font-size="10" font-weight="700" fill="#475569" text-anchor="middle">Reject</text>
+      </g>
+
+      <!-- Leave Item 2 -->
+      <g transform="translate(20, 148)">
+        <rect width="280" height="82" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+        <text x="14" y="24" font-family="sans-serif" font-size="12" font-weight="700" fill="#0F172A">Manish Verma • Sick Leave</text>
+        <text x="14" y="42" font-family="sans-serif" font-size="11" fill="#64748B">Oct 30 (1 Day Medical)</text>
+        <rect x="156" y="50" width="56" height="22" rx="6" fill="#10B981"/>
+        <text x="184" y="65" font-family="sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">Approve</text>
+        <rect x="218" y="50" width="48" height="22" rx="6" fill="#E2E8F0"/>
+        <text x="242" y="65" font-family="sans-serif" font-size="10" font-weight="700" fill="#475569" text-anchor="middle">Reject</text>
+      </g>
+
+      <!-- Monthly Quota Mini Card -->
+      <g transform="translate(20, 240)">
+        <rect width="280" height="88" rx="10" fill="#F0FDF4" stroke="#BBF7D0"/>
+        <text x="14" y="28" font-family="sans-serif" font-size="12" font-weight="700" fill="#166534">Department Leave Quota Healthy</text>
+        <text x="14" y="48" font-family="sans-serif" font-size="11" fill="#15803D">92% average departmental presence rate</text>
+        <!-- Mini progress bar -->
+        <rect x="14" y="60" width="252" height="8" rx="4" fill="#DCFCE7"/>
+        <rect x="14" y="60" width="232" height="8" rx="4" fill="#10B981"/>
+      </g>
+    </g>
+
+  </g>
+</svg>

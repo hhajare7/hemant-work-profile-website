@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="100%" height="100%">
+  <defs>
+    <linearGradient id="ems-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+    <filter id="ems-shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#ems-bg)"/>
+
+  <!-- Left Sidebar -->
+  <rect x="0" y="0" width="220" height="675" fill="#0F172A"/>
+  
+  <!-- Logo -->
+  <g transform="translate(24, 28)">
+    <rect width="36" height="36" rx="10" fill="#0284C7"/>
+    <text x="18" y="24" font-family="sans-serif" font-size="16" font-weight="900" fill="#FFFFFF" text-anchor="middle">EMS</text>
+    <text x="48" y="24" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="800" fill="#FFFFFF">STAFF PORTAL</text>
+    <text x="48" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" fill="#94A3B8">ORG HIERARCHY</text>
+  </g>
+
+  <!-- Sidebar Nav Items -->
+  <g transform="translate(16, 95)">
+    <rect width="188" height="40" rx="8" fill="#0284C7" fill-opacity="0.2"/>
+    <text x="36" y="25" font-family="sans-serif" font-size="13" font-weight="700" fill="#38BDF8">Org Tree &amp; Directory</text>
+    <text x="36" y="66" font-family="sans-serif" font-size="13" font-weight="500" fill="#94A3B8">Departments</text>
+    <text x="36" y="106" font-family="sans-serif" font-size="13" font-weight="500" fill="#94A3B8">Permissions &amp; Roles</text>
+    <text x="36" y="146" font-family="sans-serif" font-size="13" font-weight="500" fill="#94A3B8">Onboarding Queue</text>
+  </g>
+
+  <!-- Top App Bar with Search -->
+  <rect x="220" y="0" width="980" height="64" fill="#FFFFFF"/>
+  <line x1="220" y1="64" x2="1200" y2="64" stroke="#E2E8F0" stroke-width="1"/>
+  
+  <!-- Search Input Bar -->
+  <g transform="translate(250, 14)">
+    <rect width="460" height="36" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="36" y="23" font-family="sans-serif" font-size="12" fill="#94A3B8">Search 250+ employees, titles, or department teams...</text>
+    <circle cx="20" cy="18" r="5" stroke="#94A3B8" stroke-width="1.5" fill="none"/>
+    <line x1="24" y1="22" x2="28" y2="26" stroke="#94A3B8" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Top Right Badges -->
+  <g transform="translate(940, 16)">
+    <rect width="130" height="32" rx="16" fill="#F0F9FF" stroke="#BAE6FD" stroke-width="1"/>
+    <text x="65" y="20" font-family="sans-serif" font-size="11" font-weight="700" fill="#0369A1" text-anchor="middle">248 Employees</text>
+    <circle cx="1160" cy="16" r="16" fill="#E2E8F0"/>
+    <text x="1160" y="20" font-family="sans-serif" font-size="11" font-weight="700" fill="#475569" text-anchor="middle">HR</text>
+  </g>
+
+  <!-- Main Content Body -->
+  <g transform="translate(244, 84)">
+    
+    <!-- Left Section: Interactive Org Tree (560px wide) -->
+    <g transform="translate(0, 0)">
+      <rect width="560" height="465" rx="14" fill="#FFFFFF" stroke="#E2E8F0" filter="url(#ems-shadow)"/>
+      <text x="24" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#0F172A">Organizational Tree &amp; Reporting Lines</text>
+      
+      <!-- VP Node -->
+      <g transform="translate(180, 60)">
+        <rect width="200" height="64" rx="10" fill="#F8FAFC" stroke="#0284C7" stroke-width="2"/>
+        <circle cx="28" cy="32" r="16" fill="#E0F2FE"/>
+        <text x="28" y="36" font-family="sans-serif" font-size="10" font-weight="800" fill="#0284C7" text-anchor="middle">VP</text>
+        <text x="54" y="26" font-family="sans-serif" font-size="12" font-weight="700" fill="#0F172A">Siddharth Rao</text>
+        <text x="54" y="42" font-family="sans-serif" font-size="10" font-weight="600" fill="#0284C7">VP of Engineering</text>
+      </g>
+
+      <!-- Connecting Lines -->
+      <line x1="280" y1="124" x2="280" y2="154" stroke="#94A3B8" stroke-width="2"/>
+      <line x1="120" y1="154" x2="440" y2="154" stroke="#94A3B8" stroke-width="2"/>
+      <line x1="120" y1="154" x2="120" y2="180" stroke="#94A3B8" stroke-width="2"/>
+      <line x1="440" y1="154" x2="440" y2="180" stroke="#94A3B8" stroke-width="2"/>
+
+      <!-- Manager Node 1 (Frontend) -->
+      <g transform="translate(30, 180)">
+        <rect width="180" height="58" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+        <text x="14" y="24" font-family="sans-serif" font-size="11" font-weight="700" fill="#0F172A">Hemant Hajare</text>
+        <text x="14" y="40" font-family="sans-serif" font-size="10" font-weight="600" fill="#D97706">Lead Frontend Eng.</text>
+      </g>
+
+      <!-- Manager Node 2 (Backend) -->
+      <g transform="translate(350, 180)">
+        <rect width="180" height="58" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+        <text x="14" y="24" font-family="sans-serif" font-size="11" font-weight="700" fill="#0F172A">Deepak Sharma</text>
+        <text x="14" y="40" font-family="sans-serif" font-size="10" font-weight="600" fill="#059669">Lead Backend Eng.</text>
+      </g>
+
+      <!-- Sub-leads under Frontend -->
+      <line x1="120" y1="238" x2="120" y2="260" stroke="#CBD5E1" stroke-width="1.5"/>
+      <g transform="translate(30, 260)">
+        <rect width="180" height="48" rx="6" fill="#F1F5F9" stroke="#E2E8F0"/>
+        <text x="12" y="20" font-family="sans-serif" font-size="11" font-weight="600" fill="#1E293B">4 Senior Frontend Engs</text>
+        <text x="12" y="34" font-family="sans-serif" font-size="9" fill="#64748B">Angular 20 • PrimeNG</text>
+      </g>
+
+      <!-- Sub-leads under Backend -->
+      <line x1="440" y1="238" x2="440" y2="260" stroke="#CBD5E1" stroke-width="1.5"/>
+      <g transform="translate(350, 260)">
+        <rect width="180" height="48" rx="6" fill="#F1F5F9" stroke="#E2E8F0"/>
+        <text x="12" y="20" font-family="sans-serif" font-size="11" font-weight="600" fill="#1E293B">6 Cloud &amp; API Engs</text>
+        <text x="12" y="34" font-family="sans-serif" font-size="9" fill="#64748B">Node.js • PostgreSQL</text>
+      </g>
+
+      <!-- Mini KPI bar at bottom -->
+      <g transform="translate(24, 340)">
+        <rect width="512" height="96" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+        <text x="16" y="26" font-family="sans-serif" font-size="11" font-weight="700" fill="#64748B">DEPARTMENT CAPACITY RATIO</text>
+        <text x="16" y="52" font-family="sans-serif" font-size="13" font-weight="700" fill="#0F172A">Frontend (28%) • Backend (42%) • QA &amp; DevOps (30%)</text>
+        <rect x="16" y="66" width="130" height="10" rx="5" fill="#D97706"/>
+        <rect x="152" y="66" width="190" height="10" rx="5" fill="#059669"/>
+        <rect x="348" y="66" width="140" height="10" rx="5" fill="#0284C7"/>
+      </g>
+    </g>
+
+    <!-- Right Section: Employee Profile Cards (340px wide) -->
+    <g transform="translate(584, 0)">
+      <rect width="340" height="465" rx="14" fill="#FFFFFF" stroke="#E2E8F0" filter="url(#ems-shadow)"/>
+      <text x="20" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#0F172A">Employee Directory Cards</text>
+
+      <!-- Profile Card 1 -->
+      <g transform="translate(20, 56)">
+        <rect width="300" height="88" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+        <circle cx="28" cy="36" r="18" fill="#FEF3C7"/>
+        <text x="28" y="40" font-family="sans-serif" font-size="11" font-weight="800" fill="#B45309" text-anchor="middle">HH</text>
+        <text x="56" y="28" font-family="sans-serif" font-size="13" font-weight="700" fill="#0F172A">Hemant Hajare</text>
+        <text x="56" y="44" font-family="sans-serif" font-size="11" font-weight="600" fill="#D97706">Lead Frontend Engineer</text>
+        <text x="56" y="60" font-family="sans-serif" font-size="10" fill="#64748B">ID: #EMP-1082 • Full-time</text>
+      </g>
+
+      <!-- Profile Card 2 -->
+      <g transform="translate(20, 156)">
+        <rect width="300" height="88" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+        <circle cx="28" cy="36" r="18" fill="#E0F2FE"/>
+        <text x="28" y="40" font-family="sans-serif" font-size="11" font-weight="800" fill="#0369A1" text-anchor="middle">PR</text>
+        <text x="56" y="28" font-family="sans-serif" font-size="13" font-weight="700" fill="#0F172A">Pooja Reddy</text>
+        <text x="56" y="44" font-family="sans-serif" font-size="11" font-weight="600" fill="#0284C7">Senior Angular Architect</text>
+        <text x="56" y="60" font-family="sans-serif" font-size="10" fill="#64748B">ID: #EMP-1094 • Full-time</text>
+      </g>
+
+      <!-- Profile Card 3 -->
+      <g transform="translate(20, 256)">
+        <rect width="300" height="88" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+        <circle cx="28" cy="36" r="18" fill="#ECFDF5"/>
+        <text x="28" y="40" font-family="sans-serif" font-size="11" font-weight="800" fill="#059669" text-anchor="middle">AK</text>
+        <text x="56" y="28" font-family="sans-serif" font-size="13" font-weight="700" fill="#0F172A">Aman Khan</text>
+        <text x="56" y="44" font-family="sans-serif" font-size="11" font-weight="600" fill="#059669">DevOps Specialist</text>
+        <text x="56" y="60" font-family="sans-serif" font-size="10" fill="#64748B">ID: #EMP-1102 • Full-time</text>
+      </g>
+
+      <!-- Bottom Quick Filter Pill -->
+      <g transform="translate(20, 360)">
+        <rect width="300" height="42" rx="8" fill="#0F172A"/>
+        <text x="150" y="26" font-family="sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">View Full 248 Staff Records →</text>
+      </g>
+    </g>
+
+  </g>
+</svg>

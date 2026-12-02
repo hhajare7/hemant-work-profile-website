@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="100%" height="100%">
+  <defs>
+    <linearGradient id="react-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="cyan-glow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="violet-glow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.0"/>
+    </linearGradient>
+    <filter id="dark-shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#react-bg)"/>
+
+  <!-- Left Sidebar -->
+  <rect x="0" y="0" width="220" height="675" fill="#0B1120" stroke="#1E293B" stroke-width="1"/>
+  
+  <!-- Logo -->
+  <g transform="translate(24, 28)">
+    <circle cx="16" cy="16" r="14" fill="#06B6D4" fill-opacity="0.2"/>
+    <ellipse cx="16" cy="16" rx="12" ry="5" stroke="#06B6D4" stroke-width="1.5" fill="none" transform="rotate(30 16 16)"/>
+    <ellipse cx="16" cy="16" rx="12" ry="5" stroke="#06B6D4" stroke-width="1.5" fill="none" transform="rotate(-30 16 16)"/>
+    <circle cx="16" cy="16" r="2.5" fill="#06B6D4"/>
+    <text x="44" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="800" fill="#F8FAFC">REACT 19</text>
+    <text x="44" y="34" font-family="monospace" font-size="10" font-weight="700" fill="#06B6D4">ANALYTICS STUDIO</text>
+  </g>
+
+  <!-- Nav Items -->
+  <g transform="translate(16, 95)">
+    <rect width="188" height="38" rx="8" fill="#06B6D4" fill-opacity="0.15" stroke="#06B6D4" stroke-opacity="0.3"/>
+    <text x="32" y="24" font-family="sans-serif" font-size="13" font-weight="700" fill="#38BDF8">Live Metrics Studio</text>
+    <text x="32" y="62" font-family="sans-serif" font-size="13" font-weight="500" fill="#64748B">Zustand State Bus</text>
+    <text x="32" y="100" font-family="sans-serif" font-size="13" font-weight="500" fill="#64748B">Event Pipeline Stream</text>
+    <text x="32" y="138" font-family="sans-serif" font-size="13" font-weight="500" fill="#64748B">Tailwind Design Tokens</text>
+    <text x="32" y="176" font-family="sans-serif" font-size="13" font-weight="500" fill="#64748B">Vite HMR Inspector</text>
+  </g>
+
+  <!-- Top App Bar -->
+  <rect x="220" y="0" width="980" height="64" fill="#0B1120"/>
+  <line x1="220" y1="64" x2="1200" y2="64" stroke="#1E293B" stroke-width="1"/>
+
+  <text x="248" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="800" fill="#F8FAFC">Reactive Analytics &amp; High-Frequency Event Engine</text>
+
+  <!-- Live Pulse Pill -->
+  <g transform="translate(930, 16)">
+    <rect width="130" height="32" rx="16" fill="#10B981" fill-opacity="0.15" stroke="#10B981" stroke-width="1"/>
+    <circle cx="16" cy="16" r="4" fill="#10B981"/>
+    <text x="28" y="20" font-family="monospace" font-size="11" font-weight="700" fill="#34D399">STREAM: 60 FPS</text>
+    <circle cx="1160" cy="16" r="16" fill="#1E293B"/>
+    <text x="1160" y="20" font-family="sans-serif" font-size="11" font-weight="700" fill="#06B6D4" text-anchor="middle">R19</text>
+  </g>
+
+  <!-- Main Content Dashboard -->
+  <g transform="translate(244, 84)">
+    
+    <!-- 4 Dark Stat KPI Cards -->
+    <g transform="translate(0, 0)">
+      <!-- Card 1 -->
+      <rect width="216" height="84" rx="12" fill="#111827" stroke="#1F2937" filter="url(#dark-shadow)"/>
+      <text x="16" y="26" font-family="sans-serif" font-size="11" font-weight="600" fill="#94A3B8">EVENTS INGESTED</text>
+      <text x="16" y="58" font-family="sans-serif" font-size="24" font-weight="800" fill="#F8FAFC">1,482,900 <tspan font-size="13" font-weight="700" fill="#06B6D4">+24%</tspan></text>
+
+      <!-- Card 2 -->
+      <g transform="translate(236, 0)">
+        <rect width="216" height="84" rx="12" fill="#111827" stroke="#1F2937" filter="url(#dark-shadow)"/>
+        <text x="16" y="26" font-family="sans-serif" font-size="11" font-weight="600" fill="#94A3B8">ACTIVE USERS</text>
+        <text x="16" y="58" font-family="sans-serif" font-size="24" font-weight="800" fill="#F8FAFC">38,420 <tspan font-size="13" font-weight="700" fill="#10B981">Live</tspan></text>
+      </g>
+
+      <!-- Card 3 -->
+      <g transform="translate(472, 0)">
+        <rect width="216" height="84" rx="12" fill="#111827" stroke="#1F2937" filter="url(#dark-shadow)"/>
+        <text x="16" y="26" font-family="sans-serif" font-size="11" font-weight="600" fill="#94A3B8">STATE DISPATCH LATENCY</text>
+        <text x="16" y="58" font-family="monospace" font-size="24" font-weight="800" fill="#38BDF8">0.42 ms</text>
+      </g>
+
+      <!-- Card 4 -->
+      <g transform="translate(708, 0)">
+        <rect width="216" height="84" rx="12" fill="#111827" stroke="#1F2937" filter="url(#dark-shadow)"/>
+        <text x="16" y="26" font-family="sans-serif" font-size="11" font-weight="600" fill="#94A3B8">VITE HMR REFRESH</text>
+        <text x="16" y="58" font-family="monospace" font-size="24" font-weight="800" fill="#A78BFA">38 ms</text>
+      </g>
+    </g>
+
+    <!-- Spline Area Chart (580px wide) -->
+    <g transform="translate(0, 104)">
+      <rect width="580" height="355" rx="14" fill="#111827" stroke="#1F2937" filter="url(#dark-shadow)"/>
+      <text x="24" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">Real-Time Ingestion Throughput (Spline Visualizer)</text>
+
+      <!-- Glowing Chart Area -->
+      <g transform="translate(24, 60)">
+        <path d="M0 220 Q 90 80, 160 140 T 320 60 T 440 110 T 532 30 L 532 250 L 0 250 Z" fill="url(#cyan-glow)"/>
+        <path d="M0 220 Q 90 80, 160 140 T 320 60 T 440 110 T 532 30" fill="none" stroke="#06B6D4" stroke-width="3" stroke-linecap="round"/>
+
+        <!-- Second Accent Spline -->
+        <path d="M0 240 Q 80 180, 180 190 T 340 130 T 460 160 T 532 90 L 532 250 L 0 250 Z" fill="url(#violet-glow)"/>
+        <path d="M0 240 Q 80 180, 180 190 T 340 130 T 460 160 T 532 90" fill="none" stroke="#8B5CF6" stroke-width="2.5" stroke-linecap="round"/>
+
+        <!-- Chart Grid Lines -->
+        <line x1="0" y1="50" x2="532" y2="50" stroke="#1F2937" stroke-width="1" stroke-dasharray="4"/>
+        <line x1="0" y1="120" x2="532" y2="120" stroke="#1F2937" stroke-width="1" stroke-dasharray="4"/>
+        <line x1="0" y1="190" x2="532" y2="190" stroke="#1F2937" stroke-width="1" stroke-dasharray="4"/>
+
+        <!-- X Axis Labels -->
+        <text x="10" y="270" font-family="monospace" font-size="10" fill="#64748B">10:00</text>
+        <text x="140" y="270" font-family="monospace" font-size="10" fill="#64748B">11:00</text>
+        <text x="270" y="270" font-family="monospace" font-size="10" fill="#64748B">12:00</text>
+        <text x="400" y="270" font-family="monospace" font-size="10" fill="#64748B">13:00</text>
+        <text x="500" y="270" font-family="monospace" font-size="10" fill="#06B6D4">LIVE NOW</text>
+      </g>
+    </g>
+
+    <!-- Right Side: Zustand Live State Inspector (340px wide) -->
+    <g transform="translate(604, 104)">
+      <rect width="320" height="355" rx="14" fill="#111827" stroke="#1F2937" filter="url(#dark-shadow)"/>
+      <text x="20" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">Zustand Reactive Store Inspector</text>
+
+      <g transform="translate(20, 56)">
+        <rect width="280" height="270" rx="10" fill="#090D16" stroke="#1E293B"/>
+        <text x="16" y="26" font-family="monospace" font-size="11" fill="#38BDF8">// Zustand store slice snapshot</text>
+        <text x="16" y="48" font-family="monospace" font-size="11" fill="#F43F5E">useAnalyticsStore = create((set) =&gt; ({</text>
+        <text x="24" y="70" font-family="monospace" font-size="11" fill="#FBBF24">  events: [ 'telemetry_stream', ... ],</text>
+        <text x="24" y="92" font-family="monospace" font-size="11" fill="#34D399">  samplingRate: '60hz',</text>
+        <text x="24" y="114" font-family="monospace" font-size="11" fill="#A78BFA">  batchQueue: 1420,</text>
+        <text x="24" y="136" font-family="monospace" font-size="11" fill="#38BDF8">  flushBuffer: () =&gt; set(...),</text>
+        <text x="24" y="158" font-family="monospace" font-size="11" fill="#E2E8F0">  isMounted: true</text>
+        <text x="16" y="180" font-family="monospace" font-size="11" fill="#F43F5E">}));</text>
+
+        <!-- Live Status Footer -->
+        <rect x="16" y="206" width="248" height="42" rx="6" fill="#111827" stroke="#1F2937"/>
+        <circle cx="32" cy="227" r="4" fill="#10B981"/>
+        <text x="44" y="231" font-family="sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">Zero Component Re-renders</text>
+      </g>
+    </g>
+
+  </g>
+</svg>
